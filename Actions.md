@@ -26,3 +26,7 @@ Transform action is use convert artifact of one type into another type. For exam
                     .To<RefundDocument>()
                     .Using<JsonConverter>())
 ```
+Transformer must implement `IDataConverter` interface. At the moment the only supported transformer is `JsonConverter`.
+
+## Wait
+Wait operation waits for specific period of time. Interval is provided as `TimeSpan` value.
